@@ -10,9 +10,9 @@ All my projects in one place. Details and downloads live in each project's own r
 
 ## MLAB
 
-Four photo and video labs in one app: dithering, analog film, infrared and film looks, plus a camera with live effects.
+A camera with live effects and four photo and video labs: dithering, analog film, infrared and film looks.
 
-<img src="img/mlab.png" width="720" alt="MLAB on a phone: camera with a neon effect, DITHR, INFRA and GRAIN">
+<img src="img/mlab.png" width="720" alt="MLAB on a phone: camera with a neon effect, camera overlay, DITHR and INFRA">
 
 <img src="img/mlab-demo.webp" width="720" alt="The same drifting car in different MLAB looks">
 
